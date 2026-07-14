@@ -1,0 +1,1 @@
+value in main function: 100
